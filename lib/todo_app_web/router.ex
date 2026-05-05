@@ -17,8 +17,9 @@ defmodule TodoAppWeb.Router do
   scope "/", TodoAppWeb do
     pipe_through :browser
 
-    live "/", TodoLive
-    live "/notes", NotesLive
+    live "/", HomeLive
+    live "/todo", Todos.Index
+    live "/notes", Notes.Index
   end
 
   # Other scopes may use custom stacks.
